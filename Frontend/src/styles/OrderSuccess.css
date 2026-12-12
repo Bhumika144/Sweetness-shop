@@ -1,0 +1,280 @@
+
+/* Order Success Page */
+
+.success-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 20px;
+    background: #faf7f2;
+    color: #49372e;
+    font-family: "Poppins", sans-serif;
+}
+
+.success-card {
+    width: 100%;
+    max-width: 620px;
+    padding: 48px 45px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #eee4da;
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(74, 48, 34, 0.07);
+}
+
+.success-icon {
+    width: 85px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    color: #71866b;
+    background: #f0f4ed;
+    border-radius: 50%;
+}
+
+.success-eyebrow {
+    margin: 0 0 12px;
+    color: #ad8172;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+.success-card h1 {
+    margin: 0 0 14px;
+    color: #49372e;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.success-message {
+    max-width: 420px;
+    margin: 0 auto 28px;
+    color: #89786e;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.success-order-number {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 19px;
+    background: #faf5ef;
+    border: 1px solid #eee3d9;
+    border-radius: 10px;
+}
+
+.success-order-number span {
+    color: #9a867a;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.success-order-number strong {
+    color: #684b3c;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.success-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.success-details > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    padding: 18px 10px;
+    background: #fffdfa;
+    border: 1px solid #eee5dc;
+    border-radius: 10px;
+}
+
+.success-details svg {
+    color: #a77b6b;
+}
+
+.success-details span {
+    color: #98857a;
+    font-size: 11px;
+}
+
+.success-details strong {
+    color: #594237;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.success-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 19px 0;
+    border-top: 1px solid #eee4da;
+    border-bottom: 1px solid #eee4da;
+    color: #594237;
+    font-size: 14px;
+}
+
+.success-total strong {
+    color: #795747;
+    font-size: 21px;
+}
+
+.success-delivery-note {
+    margin: 24px 0;
+    color: #95847a;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.success-delivery-note strong {
+    color: #665044;
+    font-weight: 500;
+}
+
+.success-shop-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 20px;
+    color: #fffaf6;
+    background: #795747;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.success-shop-button:hover {
+    background: #604333;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 550px) {
+    .success-card {
+        padding: 35px 22px;
+    }
+
+    .success-card h1 {
+        font-size: 29px;
+    }
+
+    .success-details {
+        grid-template-columns: 1fr;
+    }
+
+    .success-order-number strong {
+        font-size: 16px;
+    }
+}
+
+
+
+/* Order Tracking Timeline */
+
+.tracking-section {
+    margin-top: 5px;
+}
+
+.tracking-timeline {
+    position: relative;
+    margin: 25px 0 10px 8px;
+}
+
+.tracking-step {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    min-height: 90px;
+}
+
+.tracking-step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 34px;
+    left: 15px;
+    width: 2px;
+    height: calc(100% - 28px);
+    background: #e9ded4;
+}
+
+.tracking-marker {
+    position: relative;
+    z-index: 1;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #e6d9ce;
+    border-radius: 50%;
+    background: #fffdfa;
+    color: #a18b7d;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.tracking-step-content {
+    padding: 3px 0 20px;
+}
+
+.tracking-step-content h4 {
+    margin: 0 0 6px;
+    color: #8c7b70;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.tracking-step-content p {
+    margin: 0;
+    color: #a18b7d;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.tracking-step.completed .tracking-marker {
+    border-color: #a77761;
+    background: #a77761;
+    color: #fff;
+}
+
+.tracking-step.completed:not(:last-child)::before {
+    background: #a77761;
+}
+
+.tracking-step.completed .tracking-step-content h4 {
+    color: #593b2d;
+}
+
+.tracking-step.current .tracking-step-content h4 {
+    color: #a36c55;
+    font-weight: 700;
+}
+
+.tracking-current-label {
+    display: inline-block;
+    margin-top: 9px;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #f4e9e1;
+    color: #a36c55;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}

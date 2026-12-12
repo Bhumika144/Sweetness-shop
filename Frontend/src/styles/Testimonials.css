@@ -1,0 +1,125 @@
+
+.testimonials-section {
+  width: 92%;
+  max-width: 1400px;
+  margin: 0 auto 110px;
+}
+
+.testimonials-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.testimonials-heading > p {
+  color: #b68170;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.testimonials-heading h2 {
+  color: #563b30;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.testimonials-heading span {
+  color: #88766c;
+  font-size: 14px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.testimonial-card {
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(222, 207, 195, 0.6);
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(75, 49, 35, 0.035);
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.quote-icon {
+  color: #c99b89;
+  margin-bottom: 20px;
+}
+
+.review-stars {
+  display: flex;
+  gap: 4px;
+  color: #c99561;
+  margin-bottom: 18px;
+}
+
+.review-text {
+  color: #765f53;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.8;
+  min-height: 125px;
+  margin-bottom: 25px;
+}
+
+.review-customer {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-top: 18px;
+  border-top: 1px solid #eee3da;
+}
+
+.customer-avatar {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eee0d6;
+  color: #765447;
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.review-customer h3 {
+  color: #563b30;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.review-customer span {
+  color: #9a8579;
+  font-size: 11px;
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-card {
+    padding: 25px;
+  }
+
+  .review-text {
+    min-height: auto;
+  }
+}

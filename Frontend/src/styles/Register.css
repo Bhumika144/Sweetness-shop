@@ -1,0 +1,349 @@
+
+/* =================================
+   REGISTER PAGE BACKGROUND
+================================= */
+
+.register-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 35px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    background:
+        linear-gradient(
+            rgba(43, 27, 21, 0.48),
+            rgba(43, 27, 21, 0.60)
+        ),
+        url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=2000&q=90");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: inherit;
+}
+
+/* =================================
+   REGISTER CARD
+================================= */
+
+.register-card {
+    width: 100%;
+    max-width: 510px;
+    padding: 25px 55px 30px;
+    background: rgba(255, 250, 246, 0.97);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 22px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(14px);
+}
+
+/* =================================
+   BACK LINK
+================================= */
+
+.register-home-link {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    color: #806b60;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.register-home-link:hover {
+    color: #ad7770;
+}
+
+/* =================================
+   CONTENT
+================================= */
+
+.register-content {
+    width: 100%;
+    max-width: 390px;
+    margin: 5px auto 0;
+}
+
+/* =================================
+   LOGO
+================================= */
+
+.register-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.register-brand img {
+    width: 185px;
+    height: 105px;
+    object-fit: contain;
+    display: block;
+}
+
+/* =================================
+   HEADING
+================================= */
+
+.register-heading {
+    text-align: center;
+    margin-bottom: 23px;
+}
+
+.register-eyebrow {
+    display: inline-block;
+    color: #b17d75;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 10px;
+}
+
+.register-heading h1 {
+    color: #4d352b;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0 0 10px;
+}
+
+.register-heading h1 span {
+    color: #bd8580;
+    font-style: italic;
+}
+
+.register-heading p {
+    color: #8c7c72;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =================================
+   FORM
+================================= */
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.register-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.register-input-group label {
+    color: #584238;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.register-input-group input {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #e8dcd4;
+    border-radius: 9px;
+    outline: none;
+    background: #fffdfb;
+    color: #4d352b;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.register-input-group input::placeholder {
+    color: #b7aaa2;
+}
+
+.register-input-group input:focus {
+    border-color: #bd8580;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(189, 133, 128, 0.13);
+}
+
+/* =================================
+   PASSWORD VISIBILITY
+================================= */
+
+.register-password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.register-password-wrapper input {
+    padding-right: 48px;
+}
+
+.register-password-toggle {
+    position: absolute;
+    right: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border: none;
+    background: transparent;
+    color: #9b8980;
+    cursor: pointer;
+}
+
+.register-password-toggle:hover {
+    color: #ad7770;
+}
+
+/* =================================
+   CREATE ACCOUNT BUTTON
+================================= */
+
+.register-button {
+    width: 100%;
+    min-height: 51px;
+    margin-top: 5px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 9px;
+    background: #68483a;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.register-button:hover:not(:disabled) {
+    background: #bd8580;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(104, 72, 58, 0.18);
+}
+
+.register-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* =================================
+   DIVIDER
+================================= */
+
+.register-divider {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 22px 0 15px;
+}
+
+.register-divider::before,
+.register-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #eadfd8;
+}
+
+.register-divider span {
+    color: #aa9990;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+    white-space: nowrap;
+}
+
+/* =================================
+   LOGIN LINK
+================================= */
+
+.register-login-link {
+    color: #8c7c72;
+    font-size: 13px;
+    text-align: center;
+    margin: 0;
+}
+
+.register-login-link a {
+    color: #a86f69;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.register-login-link a:hover {
+    text-decoration: underline;
+}
+
+/* =================================
+   ERROR
+================================= */
+
+.register-error {
+    padding: 11px 14px;
+    margin-bottom: 16px;
+    border: 1px solid #efcaca;
+    border-radius: 8px;
+    background: #fff3f2;
+    color: #a33c3c;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* =================================
+   COPYRIGHT
+================================= */
+
+.register-copyright {
+    color: #a8958b;
+    font-size: 10px;
+    text-align: center;
+    margin: 24px 0 0;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+    .register-page {
+        padding: 20px 14px;
+        background-attachment: scroll;
+    }
+
+    .register-card {
+        max-width: 440px;
+        padding: 23px 25px 25px;
+        border-radius: 17px;
+    }
+
+    .register-brand img {
+        width: 165px;
+        height: 95px;
+    }
+
+    .register-heading h1 {
+        font-size: 31px;
+    }
+}
+
+@media (max-width: 380px) {
+    .register-card {
+        padding-left: 19px;
+        padding-right: 19px;
+    }
+
+    .register-heading h1 {
+        font-size: 28px;
+    }
+}

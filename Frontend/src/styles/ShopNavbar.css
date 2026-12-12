@@ -1,0 +1,263 @@
+
+.shop-navbar {
+    width: 100%;
+    min-height: 120px;
+    padding: 5px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background: rgba(255, 250, 245, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border-bottom: 1px solid rgba(105, 75, 58, 0.12);
+    box-shadow: 0 4px 18px rgba(86, 59, 47, 0.06);
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* LOGO */
+.shop-navbar-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.shop-navbar-logo img {
+    width: 215px;
+    height: 115px;
+    object-fit: contain;
+    display: block;
+}
+
+/* CENTER GREETING */
+.shop-navbar-greeting {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+    animation: greetingFloat 3s ease-in-out infinite;
+}
+
+.shop-navbar-chef {
+    width: 82px;
+    height: 82px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.shop-navbar-greeting-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+}
+
+.greeting-hello {
+    color: #b98772;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.greeting-name {
+    color: #563b2f;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    max-width: 190px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* GENTLE MOVEMENT */
+@keyframes greetingFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* RIGHT SIDE ACTIONS */
+.shop-navbar-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 22px;
+    flex-shrink: 0;
+}
+
+.shop-navbar-orders,
+.shop-navbar-cart {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #563b2f;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.shop-navbar-orders:hover,
+.shop-navbar-cart:hover {
+    color: #b98772;
+}
+
+/* CART COUNT */
+.shop-navbar-cart {
+    position: relative;
+}
+
+.cart-count-badge {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    min-width: 19px;
+    height: 19px;
+    padding: 0 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #b98772;
+    color: white;
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* LOGOUT */
+.shop-navbar-logout {
+    padding: 10px 21px;
+    border: 1px solid #8b6655;
+    border-radius: 30px;
+    background: transparent;
+    color: #684b3d;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.shop-navbar-logout:hover {
+    background: #684b3d;
+    color: #fff;
+}
+
+/* TABLET */
+@media (max-width: 1050px) {
+    .shop-navbar {
+        padding: 5px 3%;
+        gap: 12px;
+    }
+
+    .shop-navbar-logo img {
+        width: 175px;
+        height: 100px;
+    }
+
+    .shop-navbar-chef {
+        width: 65px;
+        height: 65px;
+    }
+
+    .shop-navbar-actions {
+        gap: 14px;
+    }
+
+    .shop-navbar-orders,
+    .shop-navbar-cart {
+        font-size: 13px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .shop-navbar {
+        min-height: 95px;
+        padding: 5px 3%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 0;
+    }
+
+    .shop-navbar-logo img {
+        width: 135px;
+        height: 75px;
+    }
+
+    .shop-navbar-greeting {
+        flex: 1;
+        gap: 5px;
+    }
+
+    .shop-navbar-chef {
+        width: 48px;
+        height: 48px;
+    }
+
+    .greeting-hello {
+        font-size: 14px;
+    }
+
+    .greeting-name {
+        font-size: 15px;
+        max-width: 125px;
+    }
+
+    .shop-navbar-actions {
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+        padding: 5px 0 9px;
+    }
+
+    .shop-navbar-orders,
+    .shop-navbar-cart {
+        font-size: 12px;
+    }
+
+    .shop-navbar-logout {
+        padding: 7px 13px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 380px) {
+    .shop-navbar-logo img {
+        width: 110px;
+    }
+
+    .shop-navbar-chef {
+        width: 40px;
+        height: 40px;
+    }
+
+    .greeting-hello {
+        font-size: 12px;
+    }
+
+    .greeting-name {
+        font-size: 13px;
+        max-width: 105px;
+    }
+
+    .shop-navbar-actions {
+        gap: 17px;
+    }
+}

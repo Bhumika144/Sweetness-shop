@@ -1,0 +1,542 @@
+
+/* =================================
+   CHECKOUT PAGE
+================================= */
+
+.checkout-page {
+    position: relative;
+    min-height: 100vh;
+    padding: 125px 5% 65px;
+    background: #fcf8f4;
+    color: #563b2f;
+    font-family: inherit;
+}
+
+/* =================================
+   SWEETNESS LOGO
+================================= */
+
+.checkout-top-logo {
+    position: absolute;
+    top: 8px;
+    left: 5%;
+    z-index: 10;
+}
+
+.checkout-top-logo a {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.checkout-top-logo img {
+    display: block;
+    width: 175px;
+    height: 105px;
+    object-fit: contain;
+}
+
+/* =================================
+   MAIN CONTAINER
+================================= */
+
+.checkout-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =================================
+   PAGE HEADER
+================================= */
+
+.checkout-header {
+    margin-bottom: 35px;
+}
+
+.checkout-eyebrow {
+    margin: 0 0 10px;
+    color: #bd8a73;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.checkout-header h1 {
+    margin: 0 0 12px;
+    color: #563b2f;
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.checkout-header > p:not(.checkout-eyebrow) {
+    margin: 0;
+    color: #947d70;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.checkout-back-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: #a66f56;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.checkout-back-link:hover {
+    color: #805744;
+    text-decoration: underline;
+}
+
+/* =================================
+   CHECKOUT LAYOUT
+================================= */
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    align-items: start;
+    gap: 30px;
+}
+
+/* =================================
+   DELIVERY FORM CARD
+================================= */
+
+.checkout-form-section {
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid #eee3dc;
+    border-radius: 16px;
+    background: #fffdfb;
+    box-shadow: 0 8px 25px rgba(86, 59, 47, 0.05);
+}
+
+/* =================================
+   SECTION HEADINGS
+================================= */
+
+.checkout-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: #a97862;
+}
+
+.checkout-section-heading h2 {
+    margin: 0;
+    color: #563b2f;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* =================================
+   FORM GRID
+================================= */
+
+.checkout-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 21px 18px;
+}
+
+.checkout-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.checkout-field.full-width {
+    grid-column: 1 / -1;
+}
+
+.checkout-field label {
+    margin-bottom: 9px;
+    color: #654a3c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =================================
+   INPUTS AND TEXTAREA
+================================= */
+
+.checkout-field input,
+.checkout-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #e8dcd3;
+    border-radius: 9px;
+    outline: none;
+    background: #fcfaf8;
+    color: #563b2f;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.checkout-field input {
+    min-height: 47px;
+}
+
+.checkout-field textarea {
+    min-height: 95px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.checkout-field input::placeholder,
+.checkout-field textarea::placeholder {
+    color: #b5a49a;
+    font-size: 13px;
+}
+
+.checkout-field input:focus,
+.checkout-field textarea:focus {
+    border-color: #bd8a73;
+    box-shadow: 0 0 0 3px rgba(189, 138, 115, 0.12);
+    background: #ffffff;
+}
+
+/* =================================
+   PAYMENT SECTION
+================================= */
+
+.checkout-payment-section {
+    margin-top: 35px;
+    padding-top: 28px;
+    border-top: 1px solid #eee5df;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    border: 1px solid #e8dcd3;
+    border-radius: 12px;
+    background: #fcf8f4;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.payment-option:hover {
+    border-color: #bd8a73;
+    background: #fffaf6;
+}
+
+.payment-option input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #a97862;
+    cursor: pointer;
+}
+
+.payment-option span {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.payment-option strong {
+    color: #563b2f;
+    font-size: 14px;
+}
+
+.payment-option small {
+    color: #947d70;
+    font-size: 12px;
+}
+
+/* =================================
+   ORDER SUMMARY
+================================= */
+
+.checkout-summary {
+    position: sticky;
+    top: 25px;
+    padding: 27px;
+    border: 1px solid #eee3dc;
+    border-radius: 16px;
+    background: #fffdfb;
+    box-shadow: 0 8px 25px rgba(86, 59, 47, 0.05);
+}
+
+.checkout-summary h2 {
+    margin: 0 0 8px;
+    color: #563b2f;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.checkout-items-count {
+    margin: 0 0 20px;
+    color: #a58c7e;
+    font-size: 13px;
+}
+
+/* =================================
+   SUMMARY ITEMS
+================================= */
+
+.checkout-summary-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-height: 250px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.checkout-summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.checkout-summary-item h4 {
+    margin: 0 0 5px;
+    color: #563b2f;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.checkout-summary-item p {
+    margin: 0;
+    color: #a58c7e;
+    font-size: 12px;
+}
+
+.checkout-summary-item strong {
+    color: #654a3c;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* =================================
+   SUMMARY DIVIDERS
+================================= */
+
+.checkout-summary-divider {
+    height: 1px;
+    margin: 20px 0;
+    background: #eee5df;
+}
+
+/* =================================
+   SUMMARY ROWS
+================================= */
+
+.checkout-summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 16px;
+}
+
+.checkout-summary-row span:first-child {
+    color: #947d70;
+    font-size: 13px;
+}
+
+.checkout-summary-row span:last-child {
+    color: #563b2f;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =================================
+   TOTAL
+================================= */
+
+.checkout-summary-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.checkout-summary-total span {
+    color: #563b2f;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.checkout-summary-total strong {
+    color: #a66f56;
+    font-size: 22px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* =================================
+   ERROR MESSAGE
+================================= */
+
+.checkout-error {
+    margin-top: 20px;
+    padding: 13px 15px;
+    border: 1px solid #efc8c2;
+    border-radius: 9px;
+    background: #fff0ee;
+    color: #a94442;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* =================================
+   PLACE ORDER BUTTON
+================================= */
+
+.place-order-button {
+    width: 100%;
+    min-height: 49px;
+    margin-top: 25px;
+    padding: 13px 18px;
+    border: none;
+    border-radius: 30px;
+    background: #a97862;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.place-order-button:hover:not(:disabled) {
+    background: #805744;
+    transform: translateY(-2px);
+}
+
+.place-order-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =================================
+   SECURE NOTE
+================================= */
+
+.checkout-secure-note {
+    margin: 15px 0 0;
+    color: #a58c7e;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 950px) {
+    .checkout-layout {
+        grid-template-columns: minmax(0, 1fr) 310px;
+        gap: 20px;
+    }
+
+    .checkout-form-section {
+        padding: 23px;
+    }
+
+    .checkout-summary {
+        padding: 22px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+    .checkout-page {
+        padding: 110px 20px 45px;
+    }
+
+    .checkout-top-logo img {
+        width: 150px;
+        height: 90px;
+    }
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-summary {
+        position: static;
+    }
+
+    .checkout-header h1 {
+        font-size: 31px;
+    }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 600px) {
+    .checkout-page {
+        padding: 100px 13px 35px;
+    }
+
+    .checkout-top-logo {
+        top: 5px;
+        left: 3%;
+    }
+
+    .checkout-top-logo img {
+        width: 130px;
+        height: 78px;
+    }
+
+    .checkout-header {
+        margin-bottom: 25px;
+    }
+
+    .checkout-header h1 {
+        font-size: 27px;
+    }
+
+    .checkout-eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .checkout-header > p:not(.checkout-eyebrow) {
+        font-size: 13px;
+    }
+
+    .checkout-form-section {
+        padding: 19px 15px;
+    }
+
+    .checkout-form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .checkout-field.full-width {
+        grid-column: auto;
+    }
+
+    .checkout-section-heading h2 {
+        font-size: 18px;
+    }
+
+    .checkout-summary {
+        padding: 21px 18px;
+    }
+
+    .checkout-summary-total strong {
+        font-size: 20px;
+    }
+}
